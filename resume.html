@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Niyantri Krishnan — Cosmology Researcher</title>
+  <meta name="description" content="Niyantri Krishnan — cosmology researcher at Argonne National Laboratory, working on Halo Mass Functions, Early Dark Energy, and beyond-LCDM cosmologies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf5ed;
+      --bg-elev: #f4ecde;
+      --ink: #2a221b;
+      --ink-soft: #5a4e42;
+      --muted: #8a7c6d;
+      --accent: #b85c38;
+      --accent-soft: #d98a5f;
+      --rule: #e6d9c4;
+      --max: 780px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 64px 28px 96px;
+    }
+
+    /* Header */
+    header.hero {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 48px;
+    }
+
+    h1 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 500;
+      font-size: clamp(2.2rem, 5vw, 3rem);
+      letter-spacing: -0.01em;
+      margin: 0 0 8px;
+      line-height: 1.1;
+    }
+
+    .tagline {
+      color: var(--ink-soft);
+      font-size: 1.05rem;
+      margin: 0 0 20px;
+      max-width: 60ch;
+    }
+
+    .tagline strong { color: var(--accent); font-weight: 600; }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+      background: var(--bg-elev);
+      border: 1px solid var(--rule);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
+
+    .status::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #4caf50;
+      box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.18);
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 0.9rem;
+    }
+
+    .contact a, .contact span {
+      color: var(--ink-soft);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .contact a:hover { color: var(--accent); }
+
+    .contact .dot {
+      color: var(--rule);
+      user-select: none;
+    }
+
+    /* Sections */
+    section { margin-bottom: 56px; }
+
+    h2 {
+      font-family: 'Fraunces', Georgia, serif;
+      font-weight: 500;
+      font-size: 1.4rem;
+      letter-spacing: 0.02em;
+      margin: 0 0 24px;
+      padding-bottom: 10px;
+      color: var(--ink);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    /* Entries */
+    .entry { margin-bottom: 28px; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .entry-title {
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .entry-date {
+      font-size: 0.85rem;
+      color: var(--muted);
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .entry-sub {
+      font-size: 0.92rem;
+      color: var(--ink-soft);
+      margin-bottom: 10px;
+    }
+
+    .entry-sub em { font-style: italic; }
+    .entry-sub .org { color: var(--accent); font-weight: 500; }
+
+    .entry ul {
+      margin: 8px 0 0;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .entry ul li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+    }
+
+    .entry ul li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent-soft);
+      font-weight: 500;
+    }
+
+    /* About blurb */
+    .about p {
+      font-size: 1.05rem;
+      color: var(--ink-soft);
+      margin: 0;
+    }
+
+    /* Skills grid */
+    .skills-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 130px 1fr;
+      gap: 16px;
+      align-items: baseline;
+      font-size: 0.95rem;
+    }
+
+    .skill-label {
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .skill-list {
+      color: var(--ink-soft);
+    }
+
+    /* Pubs/talks/awards lists */
+    .simple-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .simple-list li {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 14px;
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+    }
+
+    .simple-list li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 0.65em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .simple-list a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+
+    .simple-list a:hover { border-bottom-color: var(--accent); }
+
+    .pub-meta {
+      display: block;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--rule);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Mobile */
+    @media (max-width: 540px) {
+      .wrap { padding: 40px 20px 64px; }
+      .skill-row { grid-template-columns: 1fr; gap: 4px; }
+      .entry-date { font-size: 0.8rem; }
+      h2 { font-size: 1.25rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="hero">
+      <h1>Niyantri Krishnan</h1>
+      <p class="tagline">Computational physicist with research at <strong>Argonne National Laboratory</strong> — building emulators, MCMC samplers, and Fisher forecasts to probe dark energy and large-scale structure.</p>
+      <div class="status">Open to new opportunities — research, data science, ML</div>
+      <div class="contact">
+        <a href="mailto:niyantrik@outlook.com">niyantrik@outlook.com</a>
+        <span class="dot">·</span>
+        <a href="https://www.linkedin.com/in/niyantri-krishnan" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Research</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Halo Mass Functions in Beyond-ΛCDM Cosmologies</div>
+          <div class="entry-date">Sep 2024 — Present</div>
+        </div>
+        <div class="entry-sub"><em>Dr. Katrin Heitmann &amp; Dr. Nesar Ramachandra</em> · <span class="org">Argonne National Laboratory</span></div>
+        <ul>
+          <li>Use the halo mass function as a probe of Early and Dynamical Dark Energy to identify the most informative redshifts.</li>
+          <li>Built a pipeline for estimating halo mass functions across analytical prescriptions, benchmarked against Colossus and the Mira-Titan HMF Emulator.</li>
+          <li>Integrated a Fisher forecast pipeline and visualization tooling across cosmologies.</li>
+          <li>Integrated an MCMC sampler to map parameter relations and ranges across cosmologies.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Constraining Early Dark Energy with a Power Spectra Emulator</div>
+          <div class="entry-date">Jul 2024 — Present</div>
+        </div>
+        <div class="entry-sub"><em>Dr. Katrin Heitmann &amp; Dr. Nesar Ramachandra</em> · <span class="org">Argonne National Laboratory</span></div>
+        <ul>
+          <li>Estimating EDE constraints from the linear matter power spectrum.</li>
+          <li>Built a Gaussian process emulator trained with SEPIA to predict fractional changes in the linear matter power spectrum.</li>
+          <li>Integrated Fisher forecasting and key visualization functions for EDE.</li>
+          <li>Probed the emulated spectrum against observational data across a range of k-values and redshifts.</li>
+          <li>Used MCMC sampling to study parameter ranges and relations in EDE cosmologies.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Impact of Simulation Physics on Halo Properties</div>
+          <div class="entry-date">Sep 2023 — Jul 2024</div>
+        </div>
+        <div class="entry-sub"><em>Dr. Lindsey Bleem &amp; Dr. Florian Keruzore</em> · <span class="org">Argonne National Laboratory</span></div>
+        <ul>
+          <li>Compared mean pressure profiles of baryonic gas particles across redshifts between adiabatic hydrodynamic runs and hydro with subgrid physics.</li>
+          <li>Loaded snapshots and converted raw simulation products into analysis-ready files.</li>
+          <li>Compared mass density profiles and concentration parameters across full-hydro, adiabatic-hydro, and gravity-only runs.</li>
+          <li>Characterized halo ellipticities and triaxialities in gravity-only simulations across redshifts.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Theory of Arachnid Prey Localization — Recreation</div>
+          <div class="entry-date">Jan 2023 — May 2023</div>
+        </div>
+        <div class="entry-sub"><em>Dr. Venkatesh Gopal</em> · <span class="org">Elmhurst University</span></div>
+        <ul>
+          <li>Reproduced the Stürzl–Kempter–van Hemmen theory of how scorpions locate prey from Rayleigh waves.</li>
+          <li>Computed perpendicular distance and direction of incoming waves for a circular sensor array modeling a scorpion.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Dissolved Oxygen in Tap and Deionized Water</div>
+          <div class="entry-date">Sep 2022 — Dec 2022</div>
+        </div>
+        <div class="entry-sub"><em>Dr. Alvaro Castillo</em> · <span class="org">Elmhurst University</span></div>
+        <ul>
+          <li>Cross-validated dissolved oxygen levels using Winkler's method, colorimetric analysis, and a DO meter.</li>
+          <li>Concluded the DO meter was the most accurate and precise of the three approaches.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Talks &amp; Publications</h2>
+      <ul class="simple-list">
+        <li>
+          Kéruzoré, F.; Bleem, L. E.; Frontiere, N.; <strong>Krishnan, N.</strong>, et al.
+          <em>The Picasso Gas Model: Painting Intracluster Gas on Gravity-Only Simulations</em> (2024).
+          <a href="https://arxiv.org/abs/2408.17445" target="_blank" rel="noopener">arXiv:2408.17445</a>
+          <span class="pub-meta">arXiv preprint</span>
+        </li>
+        <li>
+          <em>Exploring Physics Beyond ΛCDM using Matter Power Spectra and Halo Mass Functions</em>
+          <span class="pub-meta">Northwestern Theory Group · Dec 2025</span>
+        </li>
+        <li>
+          <em>Constraining Early Dark Energy Models with Power Spectra Emulators</em>
+          <span class="pub-meta">APS Prairie Section Spring Meeting, Lewis University · Feb 2025</span>
+        </li>
+        <li>
+          <em>Constraining Early Dark Energy Models using Power Spectra Emulator</em>
+          <span class="pub-meta">Flatiron Institute · Dec 2024</span>
+        </li>
+        <li>
+          <em>Investigating the Impact of Simulation Physics on Halo Properties</em>
+          <span class="pub-meta">Young Scientist Symposium Series · Jul 2024</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Post-Baccalaureate Intern</div>
+          <div class="entry-date">Sep 2023 — Present</div>
+        </div>
+        <div class="entry-sub"><span class="org">Argonne National Laboratory</span> (via Populus Group LLC)</div>
+        <ul>
+          <li>Cosmology research with Dr. Heitmann and Dr. Bleem — see Research above.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Embedded Tutor — Calculus II</div>
+          <div class="entry-date">Aug 2020 — May 2023</div>
+        </div>
+        <div class="entry-sub"><span class="org">Elmhurst University</span></div>
+        <ul>
+          <li>Appointed Calculus II tutor — assisted with homework, led review sessions, and prepared study guides for quizzes and exams.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Physics &amp; Mathematics Tutor</div>
+          <div class="entry-date">Feb 2020 — May 2023</div>
+        </div>
+        <div class="entry-sub"><span class="org">Elmhurst University</span></div>
+        <ul>
+          <li>Held 300+ tutoring sessions across Business Calculus, Calc I–III, College Algebra, Elementary Education math, and Intro/Intermediate Physics &amp; Astronomy.</li>
+          <li>96% of tutees rated their session "Very Good" and reported feeling confident on the covered material.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">BS in Physics — Minors in Computer Science &amp; Mathematics</div>
+          <div class="entry-date">Graduated May 2023</div>
+        </div>
+        <div class="entry-sub"><span class="org">Elmhurst University</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-row">
+          <div class="skill-label">Advanced</div>
+          <div class="skill-list">Python · LaTeX · C++ · Bash · Microsoft Office Suite</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Intermediate</div>
+          <div class="skill-list">SQL · MATLAB · Octave · MAPLE · SML of New Jersey · LoggerPro</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Packages</div>
+          <div class="skill-list">scipy · numpy · jax · pandas · astropy · emcee</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Awards</h2>
+      <ul class="simple-list">
+        <li>World Scholar Award — Full Tuition Scholarship</li>
+        <li>1st place, 2022 ACCA Mathematics School Competition</li>
+        <li>Dean's List</li>
+      </ul>
+    </section>
+
+    <footer>
+      Get in touch · <a href="mailto:niyantrik@outlook.com">niyantrik@outlook.com</a>
+    </footer>
+
+  </div>
+</body>
+</html>
